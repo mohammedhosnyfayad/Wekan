@@ -156,8 +156,13 @@ viewport={{ once: true }}
 At <span className="bg-[#ff383e] px-2">WEKAN</span>, we are a specialized marketing company providing integrated marketing solutions and services. We help brands build a strong presence and reach their target audience through paid advertising, visual content creation, including videos and graphic designs, as well as website design, development, and programming. With experience and passion, we turn your ideas into creative solutions and real results that help your business grow and stand out.    </p>
   </div>
   <div className="img  w-[30%]">
-    <img className="hidden md:block text-center" src="/photo.png" alt="" />
-  </div>
+<Image
+  className="hidden md:block text-center"
+  src="/photo.png"
+  alt=""
+  width={500}
+  height={500}
+/>  </div>
 </div>
 
 </motion.div>
@@ -174,13 +179,19 @@ At <span className="bg-[#ff383e] px-2">WEKAN</span>, we are a specialized market
     “
   </div>
   <p className="text-gray-700 text-lg leading-relaxed mb-8">
-    The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a great mix of common and <span className="text-orange-500 font-medium">challenging</span> words.
-  </p>
+بصراحة شغلكم فرق معايا جدًا، قدرتوا توصلوا بشغلي لناس أكتر، والتفاعل زاد بشكل ملحوظ، وده ساعدني أحقق مبيعات أكتر  </p>
   <div className="flex items-center gap-4">
-    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&h=120&q=80" alt="Ahmad Khan" className="w-12 h-12 rounded-full object-cover" />
+<Image
+  src="/logodara.png"
+  alt="Ahmad Khan"
+  width={60}
+  height={16}
+  className="w-15 h-4 rounded-full object-cover"
+/>
+
     <div>
-      <h4 className="font-bold text-gray-900 text-base leading-tight">Ahmad Khan</h4>
-      <p className="text-gray-400 text-sm">antic_circus_76</p>
+      <h4 className="font-bold text-gray-900 text-base leading-tight">Dara Wood</h4>
+      <p className="text-gray-400 text-sm">DaraEG</p>
     </div>
   </div>
 </div>
@@ -189,13 +200,19 @@ At <span className="bg-[#ff383e] px-2">WEKAN</span>, we are a specialized market
     “
   </div>
   <p className="text-gray-700 text-lg leading-relaxed mb-8">
-    The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a great mix of common and <span className="text-orange-500 font-medium">challenging</span> words.
-  </p>
+من وقت ما بدأت أتعامل معاكم والتفاعل عندي زاد فعلًا، وناس أكتر بقت تعرفني وتوصلّي، وده فتحلي فرص شغل جديدة في مجالي  </p>
   <div className="flex items-center gap-4">
-    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&h=120&q=80" alt="Ahmad Khan" className="w-12 h-12 rounded-full object-cover" />
+<Image
+  src="/blogr.jpg"
+  alt="Ahmad Khan"
+  width={48}
+  height={48}
+  className="w-12 h-12 rounded-full object-cover"
+/>
+
     <div>
-      <h4 className="font-bold text-gray-900 text-base leading-tight">Ahmad Khan</h4>
-      <p className="text-gray-400 text-sm">antic_circus_76</p>
+      <h4 className="font-bold text-gray-900 text-base leading-tight">Ahmed Salem (Blogger)</h4>
+      <p className="text-gray-400 text-sm">Salem_76</p>
     </div>
   </div>
 </div>
@@ -204,13 +221,18 @@ At <span className="bg-[#ff383e] px-2">WEKAN</span>, we are a specialized market
     “
   </div>
   <p className="text-gray-700 text-lg leading-relaxed mb-8">
-    The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a great mix of common and <span className="text-orange-500 font-medium">challenging</span> words.
-  </p>
+التصميمات والريلز اللي بتعملوها حلوة جدًا وبتشد الانتباه، والأفكار مختلفة ومناسبة لشغلي، وده ساعدني أظهر بشكل أحسن قدام العملاء.  </p>
   <div className="flex items-center gap-4">
-    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&h=120&q=80" alt="Ahmad Khan" className="w-12 h-12 rounded-full object-cover" />
+    <Image
+  src="/adamwood.png"
+  alt="Ahmad Khan"
+  width={150}
+  height={48}
+  className="w-12 h-12 rounded-full object-cover"
+/>
     <div>
-      <h4 className="font-bold text-gray-900 text-base leading-tight">Ahmad Khan</h4>
-      <p className="text-gray-400 text-sm">antic_circus_76</p>
+      <h4 className="font-bold text-gray-900 text-base leading-tight">Adam Wood</h4>
+      <p className="text-gray-400 text-sm">AdamWoodEG</p>
     </div>
   </div>
 </div>

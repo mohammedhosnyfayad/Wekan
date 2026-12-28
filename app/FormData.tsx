@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 import React from 'react'
 import Sendform from './sendform'
@@ -179,17 +180,17 @@ Desired Goal: ${formData.desiredGoal}
           </div>
 
           {/* Right Side: Image with Floating Card */}
-          <div className="relative mt-8 min-h-[380px] flex-1 overflow-hidden rounded-[2rem] lg:mt-0 lg:min-h-[550px]">
-            <img
-              src="./marketing.jpeg"
-              alt="Solar Panels"
-              className="h-full w-full object-cover"
-            />
+<div className="relative mt-8 min-h-[380px] flex-1 overflow-hidden rounded-[2rem] lg:mt-0 lg:min-h-[550px]">
+  <Image
+    src="/marketing.jpeg"
+    alt="Solar Panels"
+    fill
+    className="object-cover"
+    sizes="(max-width: 1024px) 100vw, 50vw"
+  />
 
-            {/* Floating Project Card */}
-      
-          </div>
-
+  {/* Floating Project Card */}
+</div>
         </div>
       </div>
     </section>
