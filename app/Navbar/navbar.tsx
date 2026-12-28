@@ -6,6 +6,7 @@ import { motion } from "motion/react"
 import Link from "next/link";
 import React from 'react'
 import CounterNum from "../Counter";
+
 import { usePathname } from "next/navigation";
   const DancingScript = Dancing_Script({
     subsets: ["latin"],
@@ -34,13 +35,15 @@ export default function Navbar() {
   <nav className="fixed top-0 start-0 w-full z-20 bg-transparent">
     <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 py-3 sm:py-4">
 
-      <Link href="/" className="flex items-center">
-        <img
-          src="/logo.png"
-          className="h-10 sm:h-12 md:h-14 lg:h-15 w-auto"
-          alt="Logo"
-        />
-      </Link>
+      
+  <Image
+  src="/logo.png"
+  width={150}
+  height={92}
+  className="h-10 sm:h-12 md:h-14 lg:h-20 w-auto"
+  alt="Logo"
+/>
+   
 
       <div className="flex md:order-2 items-center gap-2 sm:gap-3">
 
